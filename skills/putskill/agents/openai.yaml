@@ -1,0 +1,11 @@
+interface:
+  display_name: "Putskill"
+  short_description: "Your personal skill library"
+  default_prompt: "Use $putskill to save this as a skill, or to find and use one of my skills."
+dependencies:
+  tools:
+    - type: "mcp"
+      value: "putskill"
+      description: "Putskill connector"
+      transport: "streamable_http"
+      url: "https://putskill.dev/mcp"

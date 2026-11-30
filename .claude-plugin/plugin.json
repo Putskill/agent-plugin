@@ -1,0 +1,19 @@
+{
+  "name": "putskill",
+  "displayName": "Putskill",
+  "version": "1.0.0",
+  "description": "Your personal and team skill library. Save what works in a chat as a reusable Agent Skill, then find and use it again from Claude or any MCP app.",
+  "author": {
+    "name": "Putskill",
+    "email": "support@putskill.dev",
+    "url": "https://putskill.dev"
+  },
+  "homepage": "https://putskill.dev",
+  "repository": "https://github.com/putskill/agent-plugin",
+  "license": "MIT",
+  "keywords": ["putskill", "skills", "agent-skills", "skill-library", "prompts", "teams"],
+  "privacyPolicyUrl": "https://putskill.dev/privacy",
+  "documentationUrl": "https://putskill.dev/docs/mcp",
+  "supportUrl": "https://putskill.dev/contact",
+  "termsOfServiceUrl": "https://putskill.dev/terms"
+}

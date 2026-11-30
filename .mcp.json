@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "putskill": {
+      "type": "http",
+      "url": "https://putskill.dev/mcp"
+    }
+  }
+}

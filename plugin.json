@@ -1,0 +1,92 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "putskill",
+  "version": "1.0.0",
+  "description": "Your personal and team skill library. Save what works in a chat as a reusable Agent Skill, then find and use it again from ChatGPT or any MCP app.",
+  "author": {
+    "name": "Putskill",
+    "email": "support@putskill.dev",
+    "url": "https://putskill.dev"
+  },
+  "homepage": "https://putskill.dev",
+  "repository": "https://github.com/putskill/agent-plugin",
+  "license": "MIT",
+  "keywords": ["putskill", "skills", "agent-skills", "skill-library", "prompts", "prompt-library", "workflows", "teams"],
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "Putskill",
+        "shortDescription": "Your personal skill library",
+        "longDescription": "Putskill keeps your Agent Skills in one library you can use from any AI app. Save a workflow from this chat as a skill, find and load your skills when you need them, attach example outputs so results stay consistent, organize skills into projects, and share them with your team. Skills are private by default; you choose when to make one unlisted, public, or shared with a team.",
+        "developerName": "Putskill",
+        "category": "Productivity",
+        "capabilities": ["Read", "Write"],
+        "websiteURL": "https://putskill.dev",
+        "privacyPolicyURL": "https://putskill.dev/privacy",
+        "termsOfServiceURL": "https://putskill.dev/terms",
+        "supportURL": "https://putskill.dev/contact",
+        "defaultPrompt": [
+          "Show me the skills in my Putskill library",
+          "Save what we just did as a Putskill skill",
+          "Use my Putskill meeting notes skill on this"
+        ],
+        "composerIcon": "./assets/icon.png",
+        "logo": "./assets/icon.png"
+      },
+      "review": {
+        "test_cases": {
+          "positive": [
+            {
+              "description": "List the skills in the signed-in account. The reviewer account already holds a skill called Meeting notes summary.",
+              "prompt": "Show me the skills in my Putskill library.",
+              "tools_triggered": "list_skills",
+              "expected_behavior": "Lists the account's skills with titles and short descriptions, including Meeting notes summary."
+            },
+            {
+              "description": "Load a saved skill and use it on text in the chat.",
+              "prompt": "Use my Putskill meeting notes skill on these notes: Ana will send the budget by Friday. We agreed to move launch to May 3. Raj owns the press list.",
+              "tools_triggered": "get_skill",
+              "expected_behavior": "Loads Meeting notes summary and returns the notes as decisions (launch moved to May 3) and action items with owners (Ana: budget by Friday; Raj: press list)."
+            },
+            {
+              "description": "Save a new private skill. Before the first save in a chat, the assistant asks the user to confirm a short label for itself (for example ChatGPT), then saves.",
+              "prompt": "Save a Putskill skill called Email polisher that rewrites a draft email to be shorter and friendlier while keeping every fact.",
+              "tools_triggered": "upsert_skill",
+              "expected_behavior": "Asks to confirm an agent label, then creates a private skill titled Email polisher and gives its link."
+            },
+            {
+              "description": "Attach an example output to an existing skill.",
+              "prompt": "Add the summary you just wrote as an example on my Meeting notes summary skill in Putskill.",
+              "tools_triggered": "add_example",
+              "expected_behavior": "Saves the summary as an example on Meeting notes summary and confirms it with the skill's link."
+            },
+            {
+              "description": "Show the account's projects.",
+              "prompt": "Which projects do I have in Putskill?",
+              "tools_triggered": "list_projects",
+              "expected_behavior": "Lists the account's projects (the reviewer account has one called Writing) and the skills filed in each."
+            }
+          ],
+          "negative": [
+            {
+              "description": "A general knowledge question. Nothing to save or load, so the plugin should not trigger.",
+              "prompt": "What is the capital of Australia?"
+            },
+            {
+              "description": "A one-off writing request with no mention of saving or a skill library. The plugin should not trigger.",
+              "prompt": "Write a short poem about autumn leaves."
+            },
+            {
+              "description": "Asking to buy ready-made prompts. Putskill is a personal library, not a store, so the plugin should not trigger.",
+              "prompt": "Where can I buy a pack of marketing prompts?"
+            }
+          ]
+        },
+        "demo_recording_url": "REPLACE_WITH_DEMO_VIDEO_URL"
+      },
+      "publication": {
+        "release_notes": "First release: browse, use, save and organize the skills in your Putskill library from ChatGPT."
+      }
+    }
+  }
+}
