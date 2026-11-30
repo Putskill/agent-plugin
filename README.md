@@ -16,7 +16,7 @@ Sign in with email or Google the first time you're asked. Pricing: https://putsk
 
 The Putskill MCP connector (`https://putskill.dev/mcp`) and a skill that teaches the assistant how to find, use, save and organize skills in your library.
 
-Agent Plugins hosts (ChatGPT, Codex and others) read `plugin.json` and `mcp.json`. Claude (claude.ai, Cowork, Claude Code) reads `.claude-plugin/plugin.json` and `.mcp.json`. Any other agent or harness can connect straight to `https://putskill.dev/mcp`; setup for each one is at https://putskill.dev/app/connectors.
+Agent Plugins hosts (ChatGPT, Codex and others) read `plugin.json` and `mcp.json`. Claude (claude.ai, Cowork, Claude Code) reads `.claude-plugin/plugin.json` and `.mcp.json`. Any other agent or harness can connect straight to `https://putskill.dev/mcp`; setup for each one is at https://putskill.dev/docs/connectors.
 
 ## Data
 
