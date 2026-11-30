@@ -1,0 +1,18 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "dev.putskill/putskill",
+  "title": "Putskill",
+  "description": "Your personal and team skill library. Save, find and reuse Agent Skills from any agent.",
+  "repository": {
+    "url": "https://github.com/putskill/agent-plugin",
+    "source": "github"
+  },
+  "version": "1.0.0",
+  "websiteUrl": "https://putskill.dev",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://putskill.dev/mcp"
+    }
+  ]
+}
