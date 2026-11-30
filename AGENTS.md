@@ -1,6 +1,6 @@
 # AGENTS.md
 
-This repo is the Putskill plugin for ChatGPT, Codex and Claude: one skill plus an MCP config pointing at `https://putskill.dev/mcp`, with a manifest for each app. The MCP server lives in the main Putskill app (`workers/mcp.ts`).
+This repo is the Putskill agent plugin: one skill plus an MCP config pointing at `https://putskill.dev/mcp`, with a manifest for each app. The MCP server lives in the main Putskill app (`workers/mcp.ts`).
 
 ## Layout
 

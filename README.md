@@ -1,6 +1,6 @@
-# Putskill for ChatGPT and Claude
+# Putskill agent plugin
 
-Your personal and team skill library. Save what works in a chat as a reusable Agent Skill, then find and use it again from ChatGPT, Claude or any MCP app.
+Your personal and team skill library. Save what works as a reusable Agent Skill, then find and use it again from any agent, harness or app that speaks MCP.
 
 Ask:
 
@@ -16,8 +16,7 @@ Sign in with email or Google the first time you're asked. Pricing: https://putsk
 
 The Putskill MCP connector (`https://putskill.dev/mcp`) and a skill that teaches the assistant how to find, use, save and organize skills in your library.
 
-- **ChatGPT and Codex** read `plugin.json` and `mcp.json`.
-- **Claude** (claude.ai, Cowork, Claude Code) reads `.claude-plugin/plugin.json` and `.mcp.json`.
+Agent Plugins hosts (ChatGPT, Codex and others) read `plugin.json` and `mcp.json`. Claude (claude.ai, Cowork, Claude Code) reads `.claude-plugin/plugin.json` and `.mcp.json`. Any other agent or harness can connect straight to `https://putskill.dev/mcp`; setup for each one is at https://putskill.dev/app/connectors.
 
 ## Data
 

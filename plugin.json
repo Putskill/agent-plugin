@@ -2,7 +2,7 @@
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "putskill",
   "version": "1.0.0",
-  "description": "Your personal and team skill library. Save what works in a chat as a reusable Agent Skill, then find and use it again from ChatGPT or any MCP app.",
+  "description": "Your personal and team skill library. Save what works as a reusable Agent Skill, then find and use it again from any agent, harness or app that speaks MCP.",
   "author": {
     "name": "Putskill",
     "email": "support@putskill.dev",
