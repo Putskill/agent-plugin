@@ -7,8 +7,17 @@
     "url": "https://github.com/putskill/agent-plugin",
     "source": "github"
   },
-  "version": "1.0.0",
+  "version": "1.0.1",
   "websiteUrl": "https://putskill.dev",
+  "icons": [
+    {
+      "src": "https://putskill.dev/android-chrome-512x512.png",
+      "mimeType": "image/png",
+      "sizes": [
+        "512x512"
+      ]
+    }
+  ],
   "remotes": [
     {
       "type": "streamable-http",
